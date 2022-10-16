@@ -1,5 +1,3 @@
-# QueryDsl 설치법
-
 ### 사용 환경
 - Spring Boot 2.7.4
 - Java 8
