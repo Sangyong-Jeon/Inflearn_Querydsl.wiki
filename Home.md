@@ -7,3 +7,4 @@
 - [JPQL vs Querydsl](https://github.com/Sangyong-Jeon/Inflearn_Querydsl/wiki/JPQL-vs-QueryDsl)
 - [기본 Q Type 활용](https://github.com/Sangyong-Jeon/Inflearn_Querydsl/wiki/기본-Q-Type-활용)
 - [검색 조건 쿼리](https://github.com/Sangyong-Jeon/Inflearn_Querydsl/wiki/검색-조건-쿼리)
+- [결과 조회](https://github.com/Sangyong-Jeon/Inflearn_Querydsl/wiki/결과-조회)
