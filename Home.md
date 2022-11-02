@@ -11,3 +11,4 @@
 - [정렬](https://github.com/Sangyong-Jeon/Inflearn_Querydsl/wiki/정렬)
 - [페이징](https://github.com/Sangyong-Jeon/Inflearn_Querydsl/wiki/페이징)
 - [집합](https://github.com/Sangyong-Jeon/Inflearn_Querydsl/wiki/집합)
+- [조인 - 기본 조인](https://github.com/Sangyong-Jeon/Inflearn_Querydsl/wiki/기본-조인,-세타조인)
