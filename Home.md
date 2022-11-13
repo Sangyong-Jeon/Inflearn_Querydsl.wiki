@@ -11,7 +11,7 @@
 - [정렬](https://github.com/Sangyong-Jeon/Inflearn_Querydsl/wiki/정렬)
 - [페이징](https://github.com/Sangyong-Jeon/Inflearn_Querydsl/wiki/페이징)
 - [집합](https://github.com/Sangyong-Jeon/Inflearn_Querydsl/wiki/집합)
-- [조인 - 기본 조인](https://github.com/Sangyong-Jeon/Inflearn_Querydsl/wiki/기본-조인,-세타조인)
+- [조인 - 기본 조인](https://github.com/Sangyong-Jeon/Inflearn_Querydsl/wiki/조인_기본-조인,-세타조인)
 - [조인 - ON절](https://github.com/Sangyong-Jeon/Inflearn_Querydsl/wiki/조인_ON절)
 - [조인 - 페치 조인](https://github.com/Sangyong-Jeon/Inflearn_Querydsl/wiki/조인_페치-조인)
 - [서브쿼리](https://github.com/Sangyong-Jeon/Inflearn_Querydsl/wiki/서브쿼리)
