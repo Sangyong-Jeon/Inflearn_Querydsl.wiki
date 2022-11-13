@@ -15,3 +15,4 @@
 - [조인 - ON절](https://github.com/Sangyong-Jeon/Inflearn_Querydsl/wiki/조인_ON절)
 - [조인 - 페치 조인](https://github.com/Sangyong-Jeon/Inflearn_Querydsl/wiki/조인_페치-조인)
 - [서브쿼리](https://github.com/Sangyong-Jeon/Inflearn_Querydsl/wiki/서브쿼리)
+- [case문](https://github.com/Sangyong-Jeon/Inflearn_Querydsl/wiki/Case-문)
