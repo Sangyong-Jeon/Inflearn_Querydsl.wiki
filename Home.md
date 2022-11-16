@@ -17,3 +17,4 @@
 - [서브쿼리](https://github.com/Sangyong-Jeon/Inflearn_Querydsl/wiki/서브쿼리)
 - [case문](https://github.com/Sangyong-Jeon/Inflearn_Querydsl/wiki/Case-문)
 - [상수,문자 더하기](https://github.com/Sangyong-Jeon/Inflearn_Querydsl/wiki/상수,문자-더하기)
+- [프로젝션과 결과 반환 - 기본](https://github.com/Sangyong-Jeon/Inflearn_Querydsl/wiki/프로젝션과-결과-반환---기본)
