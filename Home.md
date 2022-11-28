@@ -2,7 +2,7 @@
 
 ---
 
-# 목차
+### 기본 문법
 - [QueryDsl 설치법](https://github.com/Sangyong-Jeon/Inflearn_Querydsl/wiki/QueryDsl-설치법)
 - [JPQL vs Querydsl](https://github.com/Sangyong-Jeon/Inflearn_Querydsl/wiki/JPQL-vs-QueryDsl)
 - [기본 Q Type 활용](https://github.com/Sangyong-Jeon/Inflearn_Querydsl/wiki/기본-Q-Type-활용)
@@ -17,6 +17,8 @@
 - [서브쿼리](https://github.com/Sangyong-Jeon/Inflearn_Querydsl/wiki/서브쿼리)
 - [case문](https://github.com/Sangyong-Jeon/Inflearn_Querydsl/wiki/Case-문)
 - [상수,문자 더하기](https://github.com/Sangyong-Jeon/Inflearn_Querydsl/wiki/상수,문자-더하기)
+
+### 중급 문법
 - [프로젝션과 결과 반환 - 기본](https://github.com/Sangyong-Jeon/Inflearn_Querydsl/wiki/프로젝션과-결과-반환_기본)
 - [프로젝션과 결과 반환 - DTO 조회](https://github.com/Sangyong-Jeon/Inflearn_Querydsl/wiki/프로젝션과-결과-반환-_-DTO-조회)
-  - [DTO로 조회하는 이유](https://github.com/Sangyong-Jeon/Inflearn_Querydsl/wiki/조회-할-때,-DTO로-조회하는-이유)
+  - [조회시, DTO로 조회하는 이유](https://github.com/Sangyong-Jeon/Inflearn_Querydsl/wiki/조회-할-때,-DTO로-조회하는-이유)
