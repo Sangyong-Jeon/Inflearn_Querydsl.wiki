@@ -97,6 +97,7 @@ QMember member = new Qmember("memberSub");
 List<UserDto> result = queryFactory
         .select(Projections.fields(UserDto.class,
                 member.username.as("name"),
+
                 ExpressionUtils.as(
                         JPAExpressions
                                 .select(memberSub.age.max())
