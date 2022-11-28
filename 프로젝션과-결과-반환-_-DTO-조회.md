@@ -98,10 +98,11 @@ List<UserDto> result = queryFactory
         .select(Projections.fields(UserDto.class,
                 member.username.as("name"),
                 ExpressionUtils.as(
-                        .select(memberSub.age.max())
-                        .from(memberSub), "age")
-                )
-        ).from(member)
+                        JPAExpressions
+                                .select(memberSub.age.max())
+                                .from(memberSub), "age")
+        ))
+        .from(member)
         .fetch();
 ```
 위 쿼리는 member의 username을 "name" 별칭 적용하였고, "age" 별칭에는 서브쿼리로 member에서 age가 가장 높은 수를 적용함
