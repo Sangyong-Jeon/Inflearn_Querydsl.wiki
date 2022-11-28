@@ -22,3 +22,4 @@
 - [프로젝션과 결과 반환 - 기본](https://github.com/Sangyong-Jeon/Inflearn_Querydsl/wiki/프로젝션과-결과-반환_기본)
 - [프로젝션과 결과 반환 - DTO 조회](https://github.com/Sangyong-Jeon/Inflearn_Querydsl/wiki/프로젝션과-결과-반환-_-DTO-조회)
   - [조회시, DTO로 조회하는 이유](https://github.com/Sangyong-Jeon/Inflearn_Querydsl/wiki/조회-할-때,-DTO로-조회하는-이유)
+  - [DTO는 왜 쓰는 걸까?](https://github.com/Sangyong-Jeon/Inflearn_Querydsl/wiki/DTO는-왜-쓰는걸까%3F)
