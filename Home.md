@@ -24,3 +24,4 @@
   - [조회시, DTO로 조회하는 이유](https://github.com/Sangyong-Jeon/Inflearn_Querydsl/wiki/조회-할-때,-DTO로-조회하는-이유)
   - [DTO는 왜 쓰는 걸까?](https://github.com/Sangyong-Jeon/Inflearn_Querydsl/wiki/DTO는-왜-쓰는걸까%3F)
 - [프로젝션과 결과 반환 - @QueryProjection](https://github.com/Sangyong-Jeon/Inflearn_Querydsl/wiki/프로젝션과-결과-반환--_-@QueryProjection)
+- [동적쿼리 - BooleanBuilder 사용](https://github.com/Sangyong-Jeon/Inflearn_Querydsl/wiki/동적-쿼리_BooleanBuilder-사용)
