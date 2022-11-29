@@ -2,6 +2,10 @@
 
 ---
 
+강의를 보고 학습한 내용을 문서화합니다.
+
+---
+
 ### 기본 문법
 - [QueryDsl 설치법](https://github.com/Sangyong-Jeon/Inflearn_Querydsl/wiki/QueryDsl-설치법)
 - [JPQL vs Querydsl](https://github.com/Sangyong-Jeon/Inflearn_Querydsl/wiki/JPQL-vs-QueryDsl)
@@ -23,3 +27,4 @@
 - [프로젝션과 결과 반환 - DTO 조회](https://github.com/Sangyong-Jeon/Inflearn_Querydsl/wiki/프로젝션과-결과-반환-_-DTO-조회)
   - [조회시, DTO로 조회하는 이유](https://github.com/Sangyong-Jeon/Inflearn_Querydsl/wiki/조회-할-때,-DTO로-조회하는-이유)
   - [DTO는 왜 쓰는 걸까?](https://github.com/Sangyong-Jeon/Inflearn_Querydsl/wiki/DTO는-왜-쓰는걸까%3F)
+- [프로젝션과 결과 반환 - @QueryProjection](https://github.com/Sangyong-Jeon/Inflearn_Querydsl/wiki/프로젝션과-결과-반환--_-@QueryProjection)
