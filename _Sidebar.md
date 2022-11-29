@@ -1,11 +1,3 @@
-강의를 보고 학습한 내용을 문서화합니다.
-
----
-
-강의를 보고 학습한 내용을 문서화합니다.
-
----
-
 ### 기본 문법
 - [QueryDsl 설치법](https://github.com/Sangyong-Jeon/Inflearn_Querydsl/wiki/QueryDsl-설치법)
 - [JPQL vs Querydsl](https://github.com/Sangyong-Jeon/Inflearn_Querydsl/wiki/JPQL-vs-QueryDsl)
