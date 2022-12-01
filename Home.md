@@ -30,3 +30,4 @@
 - [SQL function 호출하기](https://github.com/Sangyong-Jeon/Inflearn_Querydsl/wiki/SQL-function-호출하기)
 
 ### 실무 활용 - 순수 JPA와 Querydsl
+- [순수 JPA 리포지토리와 Querydsl](https://github.com/Sangyong-Jeon/Inflearn_Querydsl/wiki/순수-JPA-리포지토리와-Querydsl)
