@@ -2,6 +2,11 @@
 
 ---
 
+### 의문점 학습
+- [조회시, DTO로 조회하는 이유](https://github.com/Sangyong-Jeon/Inflearn_Querydsl/wiki/조회-할-때,-DTO로-조회하는-이유)
+- [DTO는 왜 쓰는 걸까?](https://github.com/Sangyong-Jeon/Inflearn_Querydsl/wiki/DTO는-왜-쓰는걸까%3F)
+
+
 ### 기본 문법
 - [QueryDsl 설치법](https://github.com/Sangyong-Jeon/Inflearn_Querydsl/wiki/QueryDsl-설치법)
 - [JPQL vs Querydsl](https://github.com/Sangyong-Jeon/Inflearn_Querydsl/wiki/JPQL-vs-QueryDsl)
@@ -21,8 +26,6 @@
 ### 중급 문법
 - [프로젝션과 결과 반환 - 기본](https://github.com/Sangyong-Jeon/Inflearn_Querydsl/wiki/프로젝션과-결과-반환_기본)
 - [프로젝션과 결과 반환 - DTO 조회](https://github.com/Sangyong-Jeon/Inflearn_Querydsl/wiki/프로젝션과-결과-반환-_-DTO-조회)
-  - [조회시, DTO로 조회하는 이유](https://github.com/Sangyong-Jeon/Inflearn_Querydsl/wiki/조회-할-때,-DTO로-조회하는-이유)
-  - [DTO는 왜 쓰는 걸까?](https://github.com/Sangyong-Jeon/Inflearn_Querydsl/wiki/DTO는-왜-쓰는걸까%3F)
 - [프로젝션과 결과 반환 - @QueryProjection](https://github.com/Sangyong-Jeon/Inflearn_Querydsl/wiki/프로젝션과-결과-반환--_-@QueryProjection)
 - [동적쿼리 - BooleanBuilder 사용](https://github.com/Sangyong-Jeon/Inflearn_Querydsl/wiki/동적-쿼리_BooleanBuilder-사용)
 - [동적쿼리 - Where 다중 파라미터 사용](https://github.com/Sangyong-Jeon/Inflearn_Querydsl/wiki/동적쿼리_Where-다중-파라미터-사용)
