@@ -34,4 +34,5 @@
 
 ### 실무 활용 - 순수 JPA와 Querydsl
 - [순수 JPA 리포지토리와 Querydsl](https://github.com/Sangyong-Jeon/Inflearn_Querydsl/wiki/순수-JPA-리포지토리와-Querydsl)
-- [동작 쿼리와 성능 최적화 조회 Builder 사용](https://github.com/Sangyong-Jeon/Inflearn_Querydsl/wiki/동작-쿼리와-성능-최적화-조회---Builder-사용)
+- [동적 쿼리와 성능 최적화 조회 Builder 사용](https://github.com/Sangyong-Jeon/Inflearn_Querydsl/wiki/동작-쿼리와-성능-최적화-조회---Builder-사용)
+- [동적 쿼리와 성능 최적화 조회 - Where절 파라미터 사용](https://github.com/Sangyong-Jeon/Inflearn_Querydsl/wiki/동적-쿼리와-성능-최적화-조회---Where절-파라미터-사용)
