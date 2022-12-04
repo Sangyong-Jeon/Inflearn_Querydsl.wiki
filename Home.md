@@ -6,6 +6,7 @@
 - [조회시, DTO로 조회하는 이유](https://github.com/Sangyong-Jeon/Inflearn_Querydsl/wiki/조회-할-때,-DTO로-조회하는-이유)
 - [DTO는 왜 쓰는 걸까?](https://github.com/Sangyong-Jeon/Inflearn_Querydsl/wiki/DTO는-왜-쓰는걸까%3F)
 - [QueryDSL과 1차 캐시 의문점](https://github.com/Sangyong-Jeon/Inflearn_Querydsl/wiki/QueryDSL과-1차-캐시의-의문점)
+- [Profile 어노테이션을 이용해서 각기 다른 환경설정하기](https://github.com/Sangyong-Jeon/Inflearn_Querydsl/wiki/Profile-어노테이션을-이용해서-각기-다른-환경설정하기)
 
 ### 기본 문법
 - [QueryDsl 설치법](https://github.com/Sangyong-Jeon/Inflearn_Querydsl/wiki/QueryDsl-설치법)
