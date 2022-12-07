@@ -46,3 +46,4 @@
 - [인터페이스 지원 - QuerydslPredicateExecutor](https://github.com/Sangyong-Jeon/Inflearn_Querydsl/wiki/인터페이스-지원_QuerydslPredicateExecutor)
 - [Querydsl Web 지원](https://github.com/Sangyong-Jeon/Inflearn_Querydsl/wiki/Querydsl-Web-지원)
 - [리포지토리 지원 - QuerydslRepositorySupport](https://github.com/Sangyong-Jeon/Inflearn_Querydsl/wiki/리포지토리-지원_QuerydslRepositorySupport)
+- [Queerydsl 지원 클래스 직접 만들기](https://github.com/Sangyong-Jeon/Inflearn_Querydsl/wiki/Querydsl-지원-클래스-직접-만들기)
