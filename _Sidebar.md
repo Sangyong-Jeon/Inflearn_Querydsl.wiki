@@ -43,5 +43,6 @@
 - [스프링 데이터 페이징 활용3 - 컨트롤러 개발](https://github.com/Sangyong-Jeon/Inflearn_Querydsl/wiki/스프링-데이터-페이징-활용3_컨트롤러-개발)
 
 ### 스프링 데이터 JPA가 제공하는 Querydsl 기능
+- [인터페이스 지원 - QuerydslPredicateExecutor](https://github.com/Sangyong-Jeon/Inflearn_Querydsl/wiki/인터페이스-지원_QuerydslPredicateExecutor)
 - [Querydsl Web 지원](https://github.com/Sangyong-Jeon/Inflearn_Querydsl/wiki/Querydsl-Web-지원)
 - [리포지토리 지원 - QuerydslRepositorySupport](https://github.com/Sangyong-Jeon/Inflearn_Querydsl/wiki/리포지토리-지원_QuerydslRepositorySupport)
