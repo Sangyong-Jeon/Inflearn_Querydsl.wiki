@@ -38,3 +38,21 @@ return PageableExecutionUtils.getPage(content, pageable, () -> countQuery.fetchC
 - (content에 값이 있는지) and (마지막 페이지인가?)
   - `return` count 쿼리를 생략하고 `pageable.getOffset()` + `content.size()`를 넣어서 반환
 - `return` count 쿼리 실행하여 반환
+
+<br>
+
+### 참고
+- `fetchResults()`와 `fetchCount()`는 Deprecated 됐으므로 다음과 같이 수정하면 됨
+```java
+JPAQuery<Member> countQuery = queryFactory
+            .select(member.count())
+            .from(member)
+            .leftJoin(member.team, team)
+            .where(
+                    usernameEq(condition.getUsername()),
+                    teamNameEq(condition.getTeamName()),
+                    ageGoe(condition.getAgeGoe()),
+                    ageLoe(condition.getAgeLoe()));
+
+return PageableExecutionUtils.getPage(content, pageable, () -> countQuery.fetchOne());
+```
